@@ -26,11 +26,11 @@ A full-stack web application that analyzes resumes using AI. Upload a resume, co
 ## How to Run
 
 ### 1. Clone
-    git clone <your-repo-url>
-    cd AI_Resume_Analyzer_Full_Stack
+    git clone https://github.com/karthi1310/ai_resume_analyser.git
+    cd ai_resume_analyser
 
 ### 2. Backend
-    cd ai_resume_analyser/backend
+    cd backend
     pip install -r requirements.txt
 
 Create a `.env` file in the backend folder (see `.env.example`):
@@ -41,7 +41,7 @@ Create a `.env` file in the backend folder (see `.env.example`):
 
 ### 3. Frontend
 Open a new terminal:
-    cd ai_resume_analyser/frontend
+    cd frontend
     npm install
     npm run dev
 
