@@ -34,7 +34,7 @@ DATABASES = {"default": {
     "PASSWORD": os.getenv("DB_PASSWORD", ""),
     "HOST": os.getenv("DB_HOST", "127.0.0.1"),
     "PORT": os.getenv("DB_PORT", "3306"),
-    "OPTIONS": {"charset": "utf8mb4"},
+     "OPTIONS": {"charset": "utf8mb4",**({"ssl":{}} if os.getenv("DB_SSL") else {})},
 }}
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
